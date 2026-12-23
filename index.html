@@ -110,7 +110,7 @@
       <h2 class="title"><mark>Scissor Lift</mark><br><mark>Platform</mark></h2>
       <p>It lifts 100 kg to a comfortable working height and stays level all the way up. We were four students, and we wanted a lift that could really be built: less material and lower cost, without giving up the safety factor or any other requirement.</p>
     </div>
-    <img class="draw" data-r="fade" src="img/lift.webp" width="1680" height="1812" alt="Line drawing of the scissor lift platform">
+    <img class="draw" data-r="fade" src="lift.webp" width="1680" height="1812" alt="Line drawing of the scissor lift platform">
     <dl class="facts">
       <div><dt>100 kg</dt><dd>Load capacity</dd></div>
       <div><dt>700 mm</dt><dd>Lifting height, in ten seconds</dd></div>
@@ -120,7 +120,7 @@
   </div>
 
   <div class="part inside" id="lift/inside" data-spot data-r>
-    <img src="img/lift-exploded.webp" width="2172" height="3349" loading="lazy" alt="Exploded view of the lift, with the platform, scissor, pistons, columns, frame and winch separated">
+    <img src="lift-exploded.webp" width="2172" height="3349" loading="lazy" alt="Exploded view of the lift, with the platform, scissor, pistons, columns, frame and winch separated">
     <div>
       <h3 class="say">What’s inside</h3>
       <dl class="parts">
@@ -177,10 +177,10 @@
   <div class="tests" id="lift/tests" data-spot data-r>
     <div>
     <div class="quad">
-      <figure><img src="img/sim-plate-stress.webp" width="658" height="384" loading="lazy" alt="Stress simulation of the platform plate, almost all blue"><figcaption><b>Plate, stress</b>134 MPa at the corner of a fold. The steel yields at 315 MPa.</figcaption></figure>
-      <figure><img src="img/sim-plate-move.webp" width="637" height="397" loading="lazy" alt="Displacement simulation of the plate, red in the centre"><figcaption><b>Plate, movement</b>0.43 mm in the centre. The image exaggerates it.</figcaption></figure>
-      <figure><img src="img/sim-arms-stress.webp" width="213" height="427" loading="lazy" alt="Stress simulation of the scissor arms, raised"><figcaption><b>Arms, stress</b>32 MPa raised, 83 MPa folded.</figcaption></figure>
-      <figure><img src="img/sim-arms-move.webp" width="216" height="424" loading="lazy" alt="Displacement simulation of the scissor arms, raised"><figcaption><b>Arms, movement</b>0.22 mm raised, 0.90 mm folded.</figcaption></figure>
+      <figure><img src="sim-plate-stress.webp" width="658" height="384" loading="lazy" alt="Stress simulation of the platform plate, almost all blue"><figcaption><b>Plate, stress</b>134 MPa at the corner of a fold. The steel yields at 315 MPa.</figcaption></figure>
+      <figure><img src="sim-plate-move.webp" width="637" height="397" loading="lazy" alt="Displacement simulation of the plate, red in the centre"><figcaption><b>Plate, movement</b>0.43 mm in the centre. The image exaggerates it.</figcaption></figure>
+      <figure><img src="sim-arms-stress.webp" width="213" height="427" loading="lazy" alt="Stress simulation of the scissor arms, raised"><figcaption><b>Arms, stress</b>32 MPa raised, 83 MPa folded.</figcaption></figure>
+      <figure><img src="sim-arms-move.webp" width="216" height="424" loading="lazy" alt="Displacement simulation of the scissor arms, raised"><figcaption><b>Arms, movement</b>0.22 mm raised, 0.90 mm folded.</figcaption></figure>
     </div>
       <p class="honest"><b>What is still open.</b> We haven’t built it: these are simulations, and the motion study uses a simplified model. Before building it, we would check two things: that the locked pivots don’t slip, and fatigue, which we didn’t study.</p>
     </div>
@@ -239,19 +239,19 @@
   </div>
   <div class="pan" id="pan" tabindex="0" role="group" aria-roledescription="carousel" aria-label="The seven screens of the app">
     <div class="reel">
-      <img class=main src="img/lu-phone.webp" width="413" height="790" alt="Opening" draggable="false" style="--d:0">
-      <img src="img/lu-chats.webp" width="413" height="790" alt="Chats" draggable="false" style="--d:1">
-      <img src="img/lu-chat.webp" width="413" height="790" alt="A chat" draggable="false" style="--d:2">
-      <img src="img/lu-calls.webp" width="413" height="790" alt="Calls" draggable="false" style="--d:3">
-      <img src="img/lu-call.webp" width="413" height="790" alt="Incoming call" draggable="false" style="--d:-3">
-      <img src="img/lu-settings.webp" width="413" height="790" alt="Settings" draggable="false" style="--d:-2">
-      <img src="img/lu-language.webp" width="413" height="790" alt="Languages" draggable="false" style="--d:-1">
+      <img class=main src="lu-phone.webp" width="413" height="790" alt="Opening" draggable="false" style="--d:0">
+      <img src="lu-chats.webp" width="413" height="790" alt="Chats" draggable="false" style="--d:1">
+      <img src="lu-chat.webp" width="413" height="790" alt="A chat" draggable="false" style="--d:2">
+      <img src="lu-calls.webp" width="413" height="790" alt="Calls" draggable="false" style="--d:3">
+      <img src="lu-call.webp" width="413" height="790" alt="Incoming call" draggable="false" style="--d:-3">
+      <img src="lu-settings.webp" width="413" height="790" alt="Settings" draggable="false" style="--d:-2">
+      <img src="lu-language.webp" width="413" height="790" alt="Languages" draggable="false" style="--d:-1">
     </div>
     <p class="turn"><button type="button" aria-label="Previous screen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m6-6-6 6 6 6"/></svg></button><b aria-live="polite">Opening</b><button type="button" aria-label="Next screen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></button></p>
   </div>
   <div class="doors" data-r>
     <figure><svg class="device" viewBox="0 0 96 90" aria-hidden="true"><rect x="6" y="10" width="84" height="54" rx="4"/><path d="M48 64v14M32 78h32"/></svg><figcaption><b>Web</b><p>It opens in any browser. I thought of it for people who don’t have a phone, or who need someone beside them, at school or in a care home. You can message or call one person at a time.</p><small>Programmed in HTML, CSS and JavaScript</small></figcaption></figure>
-    <figure class="site"><i aria-hidden="true"></i><img src="img/lu-web.webp" width="1247" height="832" loading="lazy" alt="LinkUp Web in the browser: the list of people on the left and a conversation on the right"><figcaption>LinkUp Web, open in the browser</figcaption></figure>
+    <figure class="site"><i aria-hidden="true"></i><img src="lu-web.webp" width="1247" height="832" loading="lazy" alt="LinkUp Web in the browser: the list of people on the left and a conversation on the right"><figcaption>LinkUp Web, open in the browser</figcaption></figure>
     <div class="others">
     <figure><svg class="device" viewBox="0 0 96 90" aria-hidden="true"><rect x="28" y="6" width="40" height="78" rx="7"/><path d="M28 19h40M36 12.5h24M28 72h40"/></svg><figcaption><b>Lite</b><p>The web version, turned into a simple phone app. It’s light and quick, so people can start using LinkUp before the complete app is ready.</p><small>The same web code, adapted with hybrid tools</small></figcaption></figure>
     <figure><svg class="device" viewBox="0 0 96 90" aria-hidden="true"><rect x="28" y="6" width="40" height="78" rx="7"/><path d="M43 12h10M41 78h14"/><rect x="36" y="23" width="9" height="9" rx="2.4"/><rect x="51" y="23" width="9" height="9" rx="2.4"/><rect x="36" y="39" width="9" height="9" rx="2.4"/><rect x="51" y="39" width="9" height="9" rx="2.4"/><rect x="36" y="55" width="9" height="9" rx="2.4"/><rect x="51" y="55" width="9" height="9" rx="2.4"/></svg><figcaption><b>App</b><p>The complete version, for any device. I designed it piece by piece, with a method called Atomic Design: first the buttons and icons, then the groups they form, and then the whole screens.</p><small>Prototype with seven screens</small></figcaption></figure>

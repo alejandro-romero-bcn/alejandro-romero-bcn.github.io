@@ -139,7 +139,7 @@ const tall = { 4: 1, 6: 1, 8: 1, 9: 1, 10: 1 };
 const big = $("#big");
 let page = 0;
 const file = (i, s = "") => {
-  const p = `img/plans/${String(i + 1).padStart(2, "0")}${s}.webp`;
+  const p = `${String(i + 1).padStart(2, "0")}${s}.webp`;
   return (window.IMG || {})[p] || p;
 };
 const open = (i) => {
